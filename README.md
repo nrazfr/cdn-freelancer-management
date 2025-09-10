@@ -13,9 +13,10 @@ Freelancer-Management/
 
 ## 🚀 Getting Started
 
-### 🔧 Backend Setup
+### 
 
 ```bash
+🔧 Backend Setup
 cd BE
 dotnet run --project API
 
