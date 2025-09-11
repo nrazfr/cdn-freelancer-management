@@ -37,15 +37,9 @@ In BE/appsettings.json:
 }
 
 🔹 Step 3: Run Migrations
-If you're using Entity Framework Core:
-from root, run
 
 # After cloning and installing dependencies
 dotnet ef database update --project BE/Infrastructure --startup-project BE/API
-dotnet run --project BE/API
-
-
-dotnet ef database update
 
 If dotnet ef isn’t installed:
 dotnet tool install --global dotnet-ef
@@ -53,8 +47,7 @@ dotnet tool install --global dotnet-ef
 Make sure the instance is running before starting the backend.
 
 🔧 Backend Setup
-cd BE
-dotnet run --project API
+dotnet run --project BE/API
 
 🎨 Frontend Setup
 cd fe
