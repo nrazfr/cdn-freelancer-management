@@ -8,7 +8,7 @@ namespace Infrastructure.Data
         public AppDbContext CreateDbContext(string[] args)
         {
             var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
-            optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=freelancer_db;Username=postgres");
+            optionsBuilder.UseNpgsql("DefaultConnection");
 
             return new AppDbContext(optionsBuilder.Options);
         }
